@@ -8,17 +8,25 @@ Make sure to backup your SD card contents BEFORE following this. Your SD card wi
 
 :::
 
-::::: tabs
+::::::::: tabs
 
-:::: tab default Windows
+:::::::: tab default Windows
 
-### Section I - Formatting your SD card with sdFormatWindows
+### Section I - Formatting your SD card
 
 ::: warning
 
 It is **not** recommended to use the built in default Windows Formatting utility since this can cause compatibility problems with homebrew, as it does not format SD cards to the correct specifications set by the SD Association.
 
 :::
+
+Choose one formatting method, then continue to Section II to check your card for errors.
+
+::::::: tabs id="windows-formatter"
+
+:::::: tab default sdFormatWindows
+
+#### Section I - Formatting your SD card with sdFormatWindows
 
 ::: tip
 
@@ -32,6 +40,92 @@ Your antivirus software may detect this application as a virus. It is a false po
     - If your SD card is **32GB or less**, you can use the default settings
     - If your SD card is **64GB or more**, enable the **"Format as FAT32"** and **"Force 32KiB Cluster Size"** options
 1. Press `Format` to start the format process
+
+::::::
+
+:::::: tab SD Memory Card Formatter + GUIFormat
+
+#### Section I (Alternative) - SD Memory Card Formatter and GUIFormat
+
+::: warning
+
+Make sure to use the correct tab for your SD card size. This is important, or you may end up formatting to the wrong filesystem by choosing the wrong tab!
+
+:::
+
+::::: tabs id="windows-card-size"
+
+:::: tab default 32GB or less
+
+1. Download the latest version of [SD Memory Card Formatter](https://www.sdcard.org/downloads/formatter/sd-memory-card-formatter-for-windows-download/).
+1. Insert your SD card into your computer.
+1. Run `SD Card Formatter Setup` (the `.exe` file) in the downloaded `.zip` file with Administrator privileges, then install the program.
+1. Run `SD Card Formatter` from the Start Menu.
+1. Select your SD card’s drive letter for `Select Card`.
+    - Make sure you choose the correct drive letter, otherwise you might accidentally erase the wrong drive!
+1. Ensure that `Quick Format` is selected.
+1. Click `Format`.
+1. Click `OK`.
+1. Wait for the format to finish.
+1. Click `OK`.
+1. Close the SD Card Formatter program.
+
+::::
+
+:::: tab 64GB or larger
+
+1. Download the latest version of [SD Memory Card Formatter](https://www.sdcard.org/downloads/formatter/sd-memory-card-formatter-for-windows-download/).
+1. Insert your SD card into your computer.
+1. Run `SD Card Formatter Setup` (the `.exe` file) in the downloaded `.zip` file with Administrator privileges, then install the program.
+1. Run `SD Card Formatter` from the Start Menu.
+1. Select your SD card’s drive letter for `Select card`.
+    - Make sure you choose the correct drive letter, otherwise you might accidentally erase the wrong drive!
+1. Ensure that `Quick Format` is selected.
+1. Click `Format`.
+1. Click `OK`.
+1. Wait for the format to finish.
+1. Click `OK`.
+1. Close the SD Card Formatter program.
+
+::: warning Note
+
+**You're not done yet!** Your SD card will be formatted to exFAT at this point. The following steps will format it to FAT32.
+
+:::
+
+12. Download [GUIFormat.](https://ridgecrop.co.uk/guiformat.htm)
+1. Run `guiformat.exe`.
+1. Select your SD card’s drive letter for `Drive`.
+    - Make sure you choose the correct drive letter, otherwise you might accidentally erase the wrong drive!
+1. Set `Allocation unit size` to `32768`.
+1. Ensure that `Quick Format` is selected.
+1. Click `Start`.
+1. Click `OK`.
+
+::: info Errors in GUIFormat
+
+You may encounter an error while using GUIFormat. See below for possible codes and solutions:
+
+**Failed to open device: GetLastError()=32**
+
+- Close everything that may be using the SD card, such as any File Explorer windows.
+
+**GetLastError()=1117**
+
+- Your SD card write-protection switch may be enabled. The lock switch must be flipped upwards to allow writing to the SD card. (including formatting)
+
+:::
+
+19. Wait for the format to finish.
+1. Click `Close`.
+
+::::
+
+:::::
+
+::::::
+
+:::::::
 
 ### Section II - Checking SD card read/write for errors
 
@@ -57,9 +151,9 @@ If the test shows any other results, your SD card may be corrupted or damaged an
 
 :::
 
-::::
+::::::::
 
-:::: tab Linux
+:::::::: tab Linux
 
 ::: tip
 
@@ -171,9 +265,9 @@ If the test shows any other results, your SD card may be corrupted or damaged an
 
 :::
 
-::::
+::::::::
 
-:::: tab macOS
+:::::::: tab macOS
 
 ### Section I - Formatting your SD card with SD Formatter
 
@@ -277,9 +371,9 @@ If the test shows any other results, your SD card may be corrupted or damaged an
 
 :::
 
-::::
+::::::::
 
-:::::
+:::::::::
 
 ::: tip
 
