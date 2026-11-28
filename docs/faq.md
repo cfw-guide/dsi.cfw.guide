@@ -116,6 +116,7 @@ To avoid more users encountering these issues, we no longer recommend using Lazy
     - Some software, such as hiyaCFW, may experience incrementally longer loading times with larger SD card capacities
 - Speed class 8 or higher is recommended
 - Read the [Counterfeit MicroSD Cards Guide](https://www.flashcarts.net/microsd-fakes) to ensure you do not end up with a counterfeit SD/MicroSD card
+- Not all SD card brands are compatible with the DSi, particularly certain budget brands, as they do not appear to work properly with the DSi, so please ensure you get a brand [not listed in this page.](https://www.flashcarts.net/microsd-compatibility)
 
 ## Can I use my DSi SD card on other systems?
 Generally, yes, with two exceptions:
