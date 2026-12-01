@@ -9,6 +9,7 @@ Néhány homebrew eszköz letöltésével fogjuk kezdeni, hogy előkészüljünk
   - Azt tanácsoljuk, hogy ne használj WinRAR-t, mert ismert arról, hogy elront dolgokat
   - Ha Windows 11-et használsz javasoljuk, hogy ne használd a beépített csomagolót (Windows Explorer), mert hibát okoz azzal, hogy azt mondja a fájlnév túl hosszú vagy nem érvényes
 - Egy jó minőségű neves SD kártya (vagy neves MicroSD SD kártya adapterrel). **Ez fontos, mert kompatibilitási problémákba ütközhetsz és adatot veszthetsz, ha egy nem márkás vagy hamis SD kártyát használsz!** További információkért, [tekintsd meg azt a cikket](https://www.flashcarts.net/microsd-fakes) a hamis MicroSD kártyákról; az információ vonatkozik a teljes méretű kártyákra is.
+  - **Nem minden SD-kártya-márka kompatibilis a DSi-vel**, és furcsa problémákat okozhat, illetve előfordulhat, hogy a homebrew-alkalmazások és a játékok nem működnek megfelelően rajtuk, ezért kérjük, győződj meg róla, hogy olyan márkát választasz, amely nem szerepel a kompatibilisnek nem minősített márkák listáján. A nem kompatibilis SD-kártyák listája [ezen az oldalon található.](https://www.flashcarts.net/microsd-compatibility)
 
 ## I. rész - Előkészületek
 

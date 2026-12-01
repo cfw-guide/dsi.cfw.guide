@@ -9,6 +9,7 @@ We'll begin with downloading some homebrew tool(s), in preparation for the explo
   - 我们不建议您使用WinRAR，因为它可能会损坏数据
   - 如果您正在使用 Windows 11，我们也建议您不要使用它的内置解压 (Windows资源管理器)， 它会导致一个错误，说文件名太长或无效
 - A good quality name-brand SD card (or name-brand MicroSD with SD adapter). **This is important as you may encounter compatibility issues and loss of data using an off-brand or counterfeit SD card!** For more information, [please see this article](https://www.flashcarts.net/microsd-fakes) on fake MicroSD cards, the information it has also applies to full size SD cards.
+  - **Not all SD card brands are compatible with the DSi** and will cause strange issues and homebrew & games may not work properly on them so please ensure you get a brand that is not listed as incompatible. The list of incompatible SD cards is [listed on this page.](https://www.flashcarts.net/microsd-compatibility)
 
 ## 第一步 – 准备工作
 
@@ -25,7 +26,7 @@ Ensure your SD card is [formatted correctly with this guide](sd-card-setup.html)
 
 ::: tip
 
-不懂啥叫SD卡的\*\*”根目录“\*\*？ [**看这图片**](/assets/images/sdroot/en_US.png)
+不懂啥叫SD卡的\*\*”根目录“\*\*？[**看这图片**](/assets/images/sdroot/en_US.png)
 
 :::
 

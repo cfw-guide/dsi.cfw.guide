@@ -143,6 +143,7 @@ Azért, hogy megóvjuk a felhasználókat ezektől a problémáktól, már nem j
   - Néhány szoftver, mint például a hiyaCFW, hosszabb töltési idővel rendelkezhet nagyobb SD kártya kapacitás esetén
 - 8-as sebesség osztályú vagy gyorsabb ajánlott
 - Olvasd el a [Hamis MicroSD kártyák útmutató](https://www.flashcarts.net/microsd-fakes) hogy ne egy hamis SD/MicroSD kártyát vegyél
+- Nem minden SD-kártya-márka kompatibilis a DSi-vel, különösen bizonyos olcsóbb márkák, mivel úgy tűnik, hogy ezek nem működnek megfelelően a DSi-vel; ezért kérjük, ügyelj arra, hogy olyan márkát válassz, [amely nem szerepel ezen az oldalon.](https://www.flashcarts.net/microsd-compatibility)
 
 ## Használhatom a DSi SD kártyámat más rendszereken is?
 

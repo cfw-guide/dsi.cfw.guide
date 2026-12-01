@@ -142,6 +142,7 @@ To avoid more users encountering these issues, we no longer recommend using Lazy
   - Деякі програми, такі як hiyaCFW, можуть довше завантажуватися з більшою місткістю SD карти
 - Рекомендовано клас швидкості 8 або вище
 - Read the [Counterfeit MicroSD Cards Guide](https://www.flashcarts.net/microsd-fakes) to ensure you do not end up with a counterfeit SD/MicroSD card
+- Not all SD card brands are compatible with the DSi, particularly certain budget brands, as they do not appear to work properly with the DSi, so please ensure you get a brand [not listed in this page.](https://www.flashcarts.net/microsd-compatibility)
 
 ## Чи можу я використовувати свою SD карту з однієї DSi на іншій?
 

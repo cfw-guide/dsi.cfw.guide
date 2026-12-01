@@ -41,14 +41,14 @@ Unlaunch が既にインストールされていて、Unlaunch を更新また�
 
 1. DSi メニューで、本体設定を起動します(アイコンはグレーで、白いレンチがあります)
    - バージョンは上画面の右下に表示されます
-   - If the version is `Ver 1.4.2`, proceed with performing a system update
-   - If the version is _not_ `Ver 1.4.2`, go straight to [Section III](#section-iii-installing-updating-unlaunch)
+   - バージョンが `Ver1.4.2`の場合は、システムアップデートの実行を続行してください
+   - バージョンが `Ver1.4.2`でない場合は、[セクション III](#section-iii-installing-updating-unlaunch)に進んでください
 2. `4`をタッチして4ページ目に進んでください
 3. `システムアップデート` をタッチします。
    - コンソールの言語があなたの母国語でない場合は、3番目のオプションを選択してください
 4. インターネットに接続して更新するように求められたら「はい」をタッチしてください
    - コンソールの言語があなたの母国語でない場合は、左側のオプションを選択してください
-   - If the version is already up to date, go straight to [Section III](#section-iii-installing-updating-unlaunch)
+   - バージョンがすでに最新の場合は、[セクション III](#section-iii-installing-updating-unlaunch)に進んでください
 5. `次へ`をタッチしてください
    - コンソールの言語があなたの母国語でない場合は、右側のオプションを選択してください
 6. `同意する`をタッチしてください
@@ -59,7 +59,7 @@ Unlaunch が既にインストールされていて、Unlaunch を更新また�
 
 ## セクション III - Unlaunchのインストール/更新
 
-1. Open the menu you have installed (**TW**i**L**ight Menu++ or AKMenu-Next)
+1. インストールしたメニューを開いてください(**TW**i**L**ight Menu++ または akmenu-next)
    - Unlaunch を初めてインストールする場合は、[使用したエクスプロイト](launching-the-exploit.html)でメニューを起動してください
    - Unlaunchを既にインストールしており、アップデートしようとしている場合は、起動時に <kbd class="face">A</kbd> + <kbd class="face">B</kbd> を長押ししてください
 2. アイコンが表示されているメニューで、「Safe Unlaunch installer」(使用されているメニューや表示方法に応じて「unlaunch-installer.dsi」としてリストされます)を起動します
@@ -67,8 +67,8 @@ Unlaunch が既にインストールされていて、Unlaunch を更新また�
    - バッテリーLEDが赤色の場合、コンソールを充電するように教えてくれます。充電コードを接続後に`Yes`を選択してください
 4. デフォルトの背景を変更したい場合は、 `[Custom background]` を選択し、 <kbd class="face">A</kbd> を押して使用する背景を選択してください
    - 3 つのカスタム背景が含まれていますが、SD カードのルートにある `backgrounds` というフォルダーにさらに追加できます (フォルダーが存在しない場合は作成してください)
-5. If you want to disable the DSi menu music, select `Disable DSi menu sound` and press <kbd class="face">A</kbd> to turn it off
-6. If you want to disable the DSi splash (with health and safety message), select `Disable DSi menu H&S` and press <kbd class="face">A</kbd> to turn it off
+5. DSiメニュー音楽を無効にしたい場合は、`Disable DSi menu sound` を選択し、 <kbd class="face">A</kbd> を押してオフにします。
+6. DSiスプラッシュ(健康と安全のために)を無効にしたい場合は、`Disable DSi menu H&S` を選択し、 <kbd class="face">A</kbd> を押してオフにします
 7. Unlaunchがすでにインストールされている場合は、`Uninstall unlaunch` または `Restore launcher tmd` を選択し、完了したら <kbd class="face">A</kbd> を押してください
    - Unlaunchを**アンインストール**したいだけの場合は、ここで終わりにしてください
 8. `Install unlaunch`を選択し、<kbd class="face">A</kbd>を押してください
@@ -88,11 +88,11 @@ Unlaunchは今はデフォルトでファイルメニューを起動しますが
    - 何もリストされていない場合、または NAND の内容のみリストされている場合 (下にスクロールしても)、[SD カードを再フォーマット](sd-card-setup.html)する必要があります
 2. `OPTIONS`に移動し、利用可能なオプションを見てください
    - <kbd class="face">A</kbd> + <kbd class="face">B</kbd>はUnlaunchメニューを起動するためにハードコードされているため変更はできません
-   - The `NO BUTTON` (Which autoboots) and `BUTTON A / B / X / Y` options can be set however you like and will choose what your DSi loads at boot depending on which buttons are held. DSiWare、Homebrew (インストールしたメニューを含む)、Slot-1カード、wifiboot、UnlaunchのFilemenuのいずれかを選択できます
+   - `NO BUTTON`(自動起動)および`BUTTON A / B / X / Y`オプションは好きなように設定でき、どのボタンが押されているかに応じて起動時に DSi が読み込むものを選択します。 DSiWare、Homebrew (インストールしたメニューを含む)、Slot-1カード、wifiboot、UnlaunchのFilemenuのいずれかを選択できます
      - 元の DSi メニューの場合は、`Launcher`を選択してください
-     - For TWiLight Menu++, select `TWiLight Menu++` (Listed as `sdmc:/BOOT.NDS` on the bottom screen)
-     - For AKMenu-Next, select `AKMenu-Next` (Listed as `sdmc:/akmenu-next.dsi` on the bottom screen)
-     - For hiyaCFW, select `hiyaCFW` (Listed as `sdmc:/hiya.dsi` on the bottom screen)
+     - TWiLight Menu++の場合、`TWiLight Menu+++`を選択します(下画面では`sdmc:/BOOT.NDS`としてリストされています)
+     - AKMenu-Nextの場合は、`AKMenu-Next`を選択します(下画面では`sdmc:/akmenu-next.dsi`としてリストされています)
+     - hiyaCFWの場合は、`hiyaCFW`を選択してください(下画面では`sdmc:/hiya.dsi`としてリストされています)
    - `LOAD ERROR`は、SDカードが挿入されてないなどで、設定されたものが開始できなかったときのオプションです
 3. `SAVE & EXIT`を選択し、本体の電源を切ってください
 

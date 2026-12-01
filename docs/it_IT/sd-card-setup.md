@@ -8,17 +8,25 @@ Assicuratindi fare dei backup ai contenuti della scheda SD PRIMA di seguire la g
 
 :::
 
-::::: tabs
+::::::::: tabs
 
-:::: tab default Windows
+:::::::: tab default Windows
 
-### Sezione I - Formattazione della scheda SD con sdFormatWindows
+### Sezione I - Formattazione della scheda SD
 
 ::: warning
 
 Usare gli strumenti di formattazione integrati in Windows **non** è consigliato in quanto può causare problemi di compatibilità con homebrew, in quanto non formatta le schede SD alle specifiche corrette imposte da SD Association.
 
 :::
+
+Scegli un metodo di formattazione, poi continua alla Sezione II per verificare la presenza di errori.
+
+::::::: tabs id="windows-formatter"
+
+:::::: tab default sdFormatWindows
+
+#### Sezione I - Formattazione della scheda SD con sdFormatWindows
 
 ::: tip
 
@@ -32,6 +40,92 @@ L'antivirus potrebbe rivelare il programma come virus. È un falso positivo, in 
    - Se la scheda è di **32GB o inferiore**, puoi usare le impostazioni predefinite
    - Altrimenti, abilita **"Format as FAT32"** e **"Force 32KiB Cluster Size"**
 4. Premi `Format` per avviare il processo di formattazione
+
+::::::
+
+:::::: tab SD Memory Card Formatter + GUIFormat
+
+#### Sezione I (alternativa) - SD Memory Card Formatter e GUIFormat
+
+::: warning
+
+Assicurati di usare la scheda corretta per la dimensione della tua scheda SD. Ciò è importante, o potresti finire di formattare il filesystem sbagliato!
+
+:::
+
+::::: tabs id="windows-card-size"
+
+:::: tab default 32GB o meno
+
+1. Scarica la versione più recente di [SD Memory Card Formatter](https://www.sdcard.org/downloads/formatter/sd-memory-card-formatter-for-windows-download/).
+2. Inserisci la tua scheda SD nel computer.
+3. Esegui `SD Card Formatter Setup` (il file `.exe`) nel file `.zip` scaricato, con i privilegi Amministratore, quindi installa il programma.
+4. Seleziona `SD Card Formatter` dal menu Start.
+5. Seleziona la lettera della tua scheda SD in `Select card`.
+   - Assicurati di scegliere la lettera del drive corretta, altrimenti potresti cancellare accidentalmente l'unità sbagliata!
+6. Assicurati che `Quick Format` sia selezionato.
+7. Clicca `Format`.
+8. Clicca `OK`.
+9. Attendi il termine della formattazione.
+10. Clicca `OK`.
+11. Chiudi il programma.
+
+::::
+
+:::: tab 64GB o più
+
+1. Scarica la versione più recente di [SD Memory Card Formatter](https://www.sdcard.org/downloads/formatter/sd-memory-card-formatter-for-windows-download/).
+2. Inserisci la tua scheda SD nel computer.
+3. Esegui `SD Card Formatter Setup` (il file `.exe`) nel file `.zip` scaricato, con i privilegi Amministratore, quindi installa il programma.
+4. Seleziona `SD Card Formatter` dal menu Start.
+5. Seleziona la lettera della tua scheda SD in `Select card`.
+   - Assicurati di scegliere la lettera del drive corretta, altrimenti potresti cancellare accidentalmente l'unità sbagliata!
+6. Assicurati che `Quick Format` sia selezionato.
+7. Clicca `Format`.
+8. Clicca `OK`.
+9. Attendi il termine della formattazione.
+10. Clicca `OK`.
+11. Chiudi il programma.
+
+:::warning Nota
+
+**Non hai ancora finito!** Ora la tua scheda SD verrà formattata in exFAT. I seguenti passaggi lo formeranno in FAT32.
+
+:::
+
+12. Scarica [GUIFormat.](https://ridgecrop.co.uk/guiformat.htm)
+13. Esegui `guiformat.exe`.
+14. Seleziona su `Drive` la lettera del drive della tua scheda SD.
+    - Assicurati di scegliere la lettera del drive corretta, altrimenti potresti cancellare accidentalmente l'unità sbagliata!
+15. Imposta `Allocation unit size` a `32768`.
+16. Assicurati che `Quick Format` sia selezionato.
+17. Clicca `Start`.
+18. Clicca `OK`.
+
+:::info Errori su GUIFormat
+
+Potresti riscontrare un errore usando GUIFormat. Per i codici e le soluzioni possibili vedere di seguito:
+
+**Failed to open device: GetLastError()=32**
+
+- Chiudi tutto ciò che potrebbe stare utilizzando la scheda SD, come ad esempio qualunque schermata Esplora Risorse.
+
+**GetLastError()=1117**
+
+- Potrebbe essere stata attivata la levetta anti-scrittura della scheda SD. Assicurati che sia in alto per consentire la scrittura. (compresa la formattazione)
+
+:::
+
+19. Attendi il termine della formattazione.
+20. Clicca `Close`.
+
+::::
+
+:::::
+
+::::::
+
+:::::::
 
 ### Sezione II - Controllo lettura/scrittura della scheda SD
 
@@ -58,9 +152,9 @@ Se il test mostra altri risultati, la tua scheda SD potrebbe essere corrotta o d
 
 :::
 
-::::
+::::::::
 
-:::: tab Linux
+:::::::: tab Linux
 
 ::: tip
 
@@ -132,10 +226,11 @@ mmcblk0     179:0    0   3,8G  0 disk
 
 ### Sezione III - Uso di F3
 
-1. Scarica ed estrai [l'archivio F3](https://github.com/AltraMayor/f3/archive/v9.0.zip) in un percorso qualsiasi sul tuo computer.
+1. Scarica ed estrai [l'archivio F3](https://github.com/AltraMayor/f3/archive/v10.0.zip) in un percorso qualsiasi sul tuo computer.
 2. Avvia il terminale nella directory F3
 3. Esegui `make` per compilare F3
-4. Con la scheda SD inserita e montata, avvia `./f3write <your sd card mount point>`
+4. Esegui `cd build` per spostarti nella cartella `build` dove F3 è stato compilato
+5. Con la scheda SD inserita e montata, avvia `./f3write <your sd card mount point>`
    - Attendi che il processo sia completato. Qui sotto vedrai un esempio di output:
    ```
    $ ./f3write /media/michel/6135-3363/
@@ -146,7 +241,7 @@ mmcblk0     179:0    0   3,8G  0 disk
    Free space: 0.00 Byte
    Average Writing speed: 4.90 MB/s
    ```
-5. Esegui `./f3write <la tua scheda sd>`
+6. Esegui `./f3write <la tua scheda sd>`
 
 - Attendi che il processo sia completato. Qui sotto vedrai un esempio di output:
   ```
@@ -178,9 +273,9 @@ Se il test mostra altri risultati, la tua scheda SD potrebbe essere corrotta o d
 
 :::
 
-::::
+::::::::
 
-:::: tab macOS
+:::::::: tab macOS
 
 ### Sezione I - Formattazione della scheda SD con SD Formatter
 
@@ -286,9 +381,9 @@ Se il test mostra altri risultati, la tua scheda SD potrebbe essere corrotta o d
 
 :::
 
-::::
+::::::::
 
-:::::
+:::::::::
 
 ::: tip
 

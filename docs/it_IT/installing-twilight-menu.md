@@ -11,6 +11,12 @@
    - `roms`
    - Se hiyaCFW è installato, copia anche la cartella `title` nella root della tua SD
 
+::: warning
+
+Se ricevi un errore che dice **"Nome di file non valido o troppo lungo. Specificare un altro nome di file"**, significa che stai usando l'estrattore integrato di Windows e non uno compatibile come [7-zip](https://7-zip.org/) come specificato nella sezione [Per iniziare](get-started.html).
+
+:::
+
 ::: tip
 
 Se desideri giocare ai titoli rilasciati prima del DS(i) e del GBA, e/o usare funzioni aggiuntive (come gli add-on), vedi [Installare gli add-on](https://wiki.ds-homebrew.com/twilightmenu/installing-addons?tab=manual).

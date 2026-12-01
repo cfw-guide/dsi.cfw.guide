@@ -142,6 +142,7 @@ Untuk menghindari banyak pengguna kena isu ini, **kami tidak lagi menganjurkan L
   - Pada peranti lunak seperti hiyaCFW, mungkin akan dimuat lebih lama semakin besarnya daya tampung kartu SD
 - Kartu SD kelas kecepatan 8 ke atas dianjurkan
 - Read the [Counterfeit MicroSD Cards Guide](https://www.flashcarts.net/microsd-fakes) to ensure you do not end up with a counterfeit SD/MicroSD card
+- Not all SD card brands are compatible with the DSi, particularly certain budget brands, as they do not appear to work properly with the DSi, so please ensure you get a brand [not listed in this page.](https://www.flashcarts.net/microsd-compatibility)
 
 ## Apakah bisa kartu SD DSi digunakan konsol lain?
 

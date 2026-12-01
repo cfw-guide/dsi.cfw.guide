@@ -142,6 +142,7 @@ Lazy DSi Downloader는 기본적으로 수동 설정 과정을 건너뛰고 SD �
   - hiyaCFW와 같은 일부 소프트웨어는 SD 카드 용량이 클수록 로딩 시간이 길어질 수 있습니다
 - 속도 클래스는 8 이상을 권장합니다
 - Read the [Counterfeit MicroSD Cards Guide](https://www.flashcarts.net/microsd-fakes) to ensure you do not end up with a counterfeit SD/MicroSD card
+- Not all SD card brands are compatible with the DSi, particularly certain budget brands, as they do not appear to work properly with the DSi, so please ensure you get a brand [not listed in this page.](https://www.flashcarts.net/microsd-compatibility)
 
 ## DSi SD카드를 다른 시스템에 사용 가능한가요?
 

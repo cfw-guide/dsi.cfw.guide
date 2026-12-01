@@ -1,6 +1,6 @@
 # NANDのバックアップ
 
-このページは、NAND（DSi内部ストレージ）のバックアップ作成に関するものです。 hiyaCFWのセットアップや、DSiエミュレータ「No$GBA」や「melonDS」のセットアップに使用できます。
+このページは、NAND（DSi内部ストレージ）のバックアップ作成に関するものです。 hiyaCFWのセットアップや、DSiエミュレータ「no$gba」や「melonDS」のセットアップに使用できます。
 
 ::: tip
 
@@ -28,7 +28,7 @@ SDカードに少なくとも250MBの空き容量があることを確認して�
 ## Section II - NANDのバックアップ
 
 1. インストールしたメニューから`dumpTool`を起動します
-   - If you've used an exploit to launch it, and you're already in dumpTool, ignore this step
+   - 既にdumpToolメニューにいる場合は、このステップを無視してください
    - Unlaunchがすでにインストールされていて、「[はじめる](get-started.html#section-ii-checking-if-unlaunch-is-already-installed)」のページからこのページに移動した場合は、<kbd class="face">A</kbd> + <kbd class="face">B</kbd>を押しながら起動してください
 2. NANDのバックアップを開始するには、DSiの<kbd class="face">A</kbd>ボタンを押します
    - NANDバックアップは通常約7分かかります
@@ -49,6 +49,6 @@ SDカードに少なくとも250MBの空き容量があることを確認して�
 
 ::: tip
 
-Continue to [Choosing a Menu](choosing-a-menu.html)
+[メニューの選択](choosing-a-menu.html)に進む
 
 :::

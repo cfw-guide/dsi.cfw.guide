@@ -9,6 +9,7 @@ Empezaremos descargando una serie de herramientas homebrew a modo de preparació
   - Se recomienda evitar el uso de WinRAR, ya que usualmente arruina el proceso
   - Si estás usando Windows 11, evitar también usar el extractor incorporado en el sistema (Explorador de archivos), ya que causa un error referente al nombre del archivo siendo inválido o muy grande
 - Una tarjeta SD de marca buena (o una microSD de marca buena con un adaptador a SD). **¡Es muy importante que sea de calidad, si utilizas una tarjeta SD de marca genérica o falsificada, podrías tener problemas de compatibilidad y pérdida de datos!** Para más información, [lee este artículo](https://www.flashcarts.net/microsd-fakes) sobre las tarjetas MicroSD falsas. Su información también se aplica a las tarjetas SD.
+  - **Not all SD card brands are compatible with the DSi** and will cause strange issues and homebrew & games may not work properly on them so please ensure you get a brand that is not listed as incompatible. The list of incompatible SD cards is [listed on this page.](https://www.flashcarts.net/microsd-compatibility)
 
 ## Sección I - Preparación
 

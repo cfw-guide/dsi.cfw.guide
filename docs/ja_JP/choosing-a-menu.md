@@ -2,8 +2,8 @@
 
 ゲームを起動するためのメニューの選択肢は3つあります。必要に応じて選択してください。
 
-- **If you are unsure** (or cannot decide) which one to use, then choose [**TW**i**L**ight Menu++](#twilight-menu).
-- If you are only looking to run a DSi-Compatible Flashcart that now shows the "An Error Occurred" screen, choose [Unlaunch Standalone](#unlaunch-standalone).
+- どれを使用すればいいか**わからない**(または決められない)場合は、[**TW**i**L**Iight Menu++](#twilight-menu)を選択してください。
+- 「エラーが発生しました」という画面が表示されてしまうDSi対応フラッシュカートリッジを使用したいだけの場合は、[スタンドアローンのUnlaunch](#unlaunch-standalone)を選択してください。
 
 ## [hiyaCFW](installing-unlaunch-and-hiyacfw.html)
 
@@ -14,13 +14,13 @@ NAND アクセスを SD カードにリダイレクトすることで、シス�
 ### 長所
 
 - 元のニンテンドーDSiメニューを使用しています。再構成はされていません！
-- Games that are launched originally on DS(i) game cards can be launched from the DSi Menu after [creating forwarders](https://wiki.ds-homebrew.com/ds-index/forwarders) for them, and DSiWare can be installed with [NTM](https://github.com/Epicpkmn11/NTM/releases).
+- DS(i)ゲームカード向けにリリースされたゲームは、[フォワーダー](https://wiki.ds-homebrew.com/ds-index/forwarders)を作成することでDSiメニューから起動できるようになります。また、DSiWareは[NTM](https://github.com/Epicpkmn11/NTM/releases)を使用してインストール可能です。
 
 ### 短所
 
-- As this requires Unlaunch, the console's NAND will be written, so there's a small chance to brick your console!
+- これにはUnlaunchが必要であり、コンソールのNANDに書き込むので、コンソールがブリックする可能性がわずかにあります！
 - DSまたはDSi ゲームのみに制限されています。以前のコンソールからゲームを起動するには、それらのコンソールをエミュレートするアプリのフォワーダーを作成する必要があります。
-- Creating forwarders for games can be time-consuming when compared to just adding them to the SD card.
+- ゲームのフォワーダーを作成する作業は、単にゲームをSDカードに追加する場合と比べて時間がかかることがあります。
 - 元のDSiメニューの動作により、画面上で39個のアイコンに制限されます。
 - メニューUIはカスタマイズできません。
 
@@ -33,7 +33,7 @@ NAND アクセスを SD カードにリダイレクトすることで、シス�
 - DSiメニュー、3DSホームメニュー、およびいくつかのフラッシュカードUIに近い見た目の再構成が含まれています。
 - ほとんどの UI は、ユーザーが作成したカスタムテーマをインストールすることでカスタマイズできます。
 - DS、DSi、及びGBAのゲームを起動することができます。
-- Games from older consoles prior to the GBA can be launched by [installing an add-on.](https://wiki.ds-homebrew.com/twilightmenu/installing-addons)
+- GBA より前のコンソールのゲームは [add-on] (https://wiki.ds-homebrew.com/twilightmenu/installing-addons ) で起動できます。
 - hiyaCFWと一緒にインストールすることができます。
 
 ### 短所
@@ -50,27 +50,27 @@ NAND アクセスを SD カードにリダイレクトすることで、シス�
 
 - 最速かつ最も軽量なメニューです。
 - TWiLight Menu++のWood UIと比較した場合、メニューから機能(例:スタートメニューとグラフィカル情報/設定メニュー)が欠落することはありません。
-- Customizable by installing user-made custom themes compatible with Wood R4 & AKAIO as well as it's own upgraded themes.
-- Games from older consoles including GBA can be launched by [installing a plugin.](https://coderkei.github.io/akmenu-next-docs/guides/plugins/)
+- Wood R4やAKAIOと互換性のあるユーザー作成のカスタムテーマを導入できるほか、本機専用にアップグレードされたテーマも利用可能です。
+- GBAを含む古いコンソールからのゲームは、[プラグインをインストールする](https://coderkei.github.io/akmenu-next-docs/guides/plugins/)ことで起動できます。
 - hiyaCFWと一緒にインストールすることができます。
 
 ### 短所
 
-- Only offers the Wood/Acekard-style interface; TWiLight Menu++ offers several interface styles.
-- GBA support requires a separately installed plugin.
-- Box art is only shown with themes that support covers.
+- 複数のインターフェースが使用できるTWiLight Menu++と違い、Wood/Acekard形式のインターフェースのみが提供されます。
+- GBAゲームのサポートには個別にインストールされたプラグインが必要です。
+- ボックスアートは、カバーをサポートするテーマでのみ表示されます。
 
-## [Unlaunch Standalone](installing-unlaunch-standalone.html)
+## [スタンドアローンのUnlaunch](installing-unlaunch-standalone.html)
 
-This does not install a custom menu and relies on the stock DSi Menu, but installing Unlaunch unlocks the DSi including allowing the use of previously blocked flashcarts
+これは独自のメニューを導入せずに標準のDSiメニューを利用する形となりますが、UnlaunchをインストールすることでDSiの制限が解除され、以前は使用できなかったフラッシュカートなども使えるようになります。
 
 ### 長所
 
-- Allows for previously blocked DSi-Compatible flashcarts to work (prevents "An Error Occurred" screen for applicable flashcarts)
-- Allows for other menus to be installed in the future without requiring a prior exploit
-- Still uses stock DSi Menu
+- 以前はブロックされていたDSi対応フラッシュカートが使用可能になります(対象のフラッシュカートにおいて、「エラーが発生しました」という画面が表示されるのを防ぎます)
+- 将来的に他のメニューをインストールすることができます。事前のエクスプロイトは必要ありません
+- 標準のDSiメニューを使用します
 
 ### 短所
 
-- Does not install a menu with game loader capabilities
-- No additional customisation options
+- ゲーム起動機能を備えたメニューはインストールされません
+- 追加のカスタマイズオプションはありません

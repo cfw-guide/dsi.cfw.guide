@@ -9,6 +9,7 @@ We'll begin with downloading some homebrew tool(s), in preparation for the explo
   - Радимо вам не користуватися WinRAR, оскільки це, як відомо, може поламати деякі речі
   - Якщо ви використовуєте Windows 11, ми також радимо не використовувати його вбудований архіватор (Файловий провідник Windows), оскільки це спричинить помилку, що ім'я файлу задовге або неприпустиме
 - A good quality name-brand SD card (or name-brand MicroSD with SD adapter). **This is important as you may encounter compatibility issues and loss of data using an off-brand or counterfeit SD card!** For more information, [please see this article](https://www.flashcarts.net/microsd-fakes) on fake MicroSD cards, the information it has also applies to full size SD cards.
+  - **Not all SD card brands are compatible with the DSi** and will cause strange issues and homebrew & games may not work properly on them so please ensure you get a brand that is not listed as incompatible. The list of incompatible SD cards is [listed on this page.](https://www.flashcarts.net/microsd-compatibility)
 
 ## Розділ I - Підготовка
 

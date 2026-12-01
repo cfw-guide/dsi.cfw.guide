@@ -9,6 +9,7 @@ Per prima cosa scaricheremo alcuni tool per homebrew, in preparazione per i pass
   - Ti consigliamo di non usare WinRAR, perché è noto causare problemi
   - Se stai usando Windows 11, ti consigliamo di non utilizzare l'estrattore integrato (Windows Explorer), perché causerà un errore dicendo che il nome del file è troppo lungo o non valido
 - Una scheda SD con marca di qualità (o una MicroSD con un adattatore SD). **Questo è importante in quanto potresti incontrare problemi di compatibilità e perdita di dati utilizzando una sottomarca o una scheda SD contraffatta!** Per ulteriori informazioni, [vedi questo articolo](https://www.flashcarts.net/microsd-fakes) sulle schede MicroSD e SD fasulle.
+  - **Non tutte le marche di schede SD sono compatibili col DSi** e causeranno problemi strani e i giochi/homebrew potrebbero non funzionare correttamente. Assicurati di prendere una marca che non sia elencata come incompatibile. La lista delle schede SD incompatibili è [elencata in questa pagina.](https://www.flashcarts.net/microsd-compatibility)
 
 ## Sezione I - Preparazione
 

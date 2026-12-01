@@ -34,7 +34,7 @@ Unlaunch が `Clusters too large`, `Bad VBR`, `Bad MBR`を表示したり、SD�
 
 ## AKMenu-Next
 
-For AKMenu-Next troubleshooting, please see the [Troubleshooting Page](https://coderkei.github.io/akmenu-next-docs/guides/troubleshooting) and [FAQ](https://coderkei.github.io/akmenu-next-docs/guides/faq) page on the AKMenu-Next Documentation Website.
+AKMenu-Nextのトラブルシューティングについては、AKMenu-Next Documentation Webサイトの[トラブルシューティングページ](https://coderkei.github.io/akmenu-next-docs/guides/troubleshooting)と [FAQ](https://coderkei.github.io/akmenu-next-docs/guides/faq)のページをご覧ください。
 
 ## サポート
 

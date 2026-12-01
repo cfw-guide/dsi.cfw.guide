@@ -11,6 +11,12 @@
    - `roms`
    - If hiyaCFW is installed, copy the `title` folder to your SD card root as well
 
+::: warning
+
+If you get an error thats says **"The filename you've specified is either invalid or too long. Specify a different filename"**, this means you are using the built in Windows Extractor and you must use a compatible extractor such as [7-zip](https://7-zip.org/) as specified in the [getting started](get-started.html) section.
+
+:::
+
 ::: tip
 
 If you want to play games from before the DS(i) & GBA and/or use other additional features (known as add-ons), see [Installing Add-ons](https://wiki.ds-homebrew.com/twilightmenu/installing-addons?tab=manual).

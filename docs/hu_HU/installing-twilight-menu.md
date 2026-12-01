@@ -11,6 +11,12 @@
    - `roms`
    - Ha a hiyaCFW telepített, másold a `title` mappát is az SD kártyád gyökerébe
 
+::: warning
+
+Ha a következő hibaüzenetet kapod: **"The filename you've specified is either invalid or too long. Specify a different filename"**, ez azt jelenti, hogy a Windows beépített kicsomagoló programját használod, és a [Kezdeti lépések](get-started.html) részben leírtak szerint egy kompatibilis kicsomagoló programot, például a [7-zip](https://7-zip.org/)-et kell használnod helyette.
+
+:::
+
 ::: tip
 
 Ha szeretnél játékokakkal játszani a DS(i) & GBA megelőző időkből és/vagy használni további szolgáltatások (add-on-ként ismerted), tekintsd meg a [Bővítmények telepítését](https://wiki.ds-homebrew.com/twilightmenu/installing-addons?tab=manual).

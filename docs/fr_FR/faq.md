@@ -142,6 +142,7 @@ Pour éviter que d'autres utilisateurs rencontrent ces problèmes, nous ne recom
   - Certains logiciels, comme hiyaCFW, peuvent avoir des temps de chargement plus longs avec des cartes SD de plus grande capacité
 - La classe de vitesse 8 ou plus est recommandée
 - Read the [Counterfeit MicroSD Cards Guide](https://www.flashcarts.net/microsd-fakes) to ensure you do not end up with a counterfeit SD/MicroSD card
+- Not all SD card brands are compatible with the DSi, particularly certain budget brands, as they do not appear to work properly with the DSi, so please ensure you get a brand [not listed in this page.](https://www.flashcarts.net/microsd-compatibility)
 
 ## Puis-je utiliser ma carte SD DSi sur d'autres systèmes ?
 

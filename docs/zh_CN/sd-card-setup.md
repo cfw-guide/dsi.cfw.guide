@@ -4,21 +4,29 @@ This page is for preparing your SD card for your device. In the process, we'll f
 
 ::: danger
 
-在开始操作前，记得备份你SD卡里的内容。 你的SD卡数据将在这个过程中被完全擦除。
+在开始操作前，记得备份你SD卡里的内容。你的SD卡数据将在这个过程中被完全擦除。
 
 :::
 
-::::: tabs
+::::::::: tabs
 
-:::: tab default Windows
+:::::::: tab default Windows
 
-### Section I - Formatting your SD card with sdFormatWindows
+### Section I - Formatting your SD card
 
 ::: warning
 
 It is **not** recommended to use the built in default Windows Formatting utility since this can cause compatibility problems with homebrew, as it does not format SD cards to the correct specifications set by the SD Association.
 
 :::
+
+Choose one formatting method, then continue to Section II to check your card for errors.
+
+::::::: tabs id="windows-formatter"
+
+:::::: tab default sdFormatWindows
+
+#### Section I - Formatting your SD card with sdFormatWindows
 
 ::: tip
 
@@ -32,6 +40,92 @@ Your antivirus software may detect this application as a virus. It is a false po
    - If your SD card is **32GB or less**, you can use the default settings
    - If your SD card is **64GB or more**, enable the **"Format as FAT32"** and **"Force 32KiB Cluster Size"** options
 4. Press `Format` to start the format process
+
+::::::
+
+:::::: tab SD Memory Card Formatter + GUIFormat
+
+#### Section I (Alternative) - SD Memory Card Formatter and GUIFormat
+
+::: warning
+
+Make sure to use the correct tab for your SD card size. This is important, or you may end up formatting to the wrong filesystem by choosing the wrong tab!
+
+:::
+
+::::: tabs id="windows-card-size"
+
+:::: tab default 32GB or less
+
+1. Download the latest version of [SD Memory Card Formatter](https://www.sdcard.org/downloads/formatter/sd-memory-card-formatter-for-windows-download/).
+2. Insert your SD card into your computer.
+3. Run `SD Card Formatter Setup` (the `.exe` file) in the downloaded `.zip` file with Administrator privileges, then install the program.
+4. Run `SD Card Formatter` from the Start Menu.
+5. Select your SD card’s drive letter for `Select Card`.
+   - Make sure you choose the correct drive letter, otherwise you might accidentally erase the wrong drive!
+6. Ensure that `Quick Format` is selected.
+7. Click `Format`.
+8. Click `OK`.
+9. Wait for the format to finish.
+10. Click `OK`.
+11. Close the SD Card Formatter program.
+
+
+
+:::: tab 64GB or larger
+
+1. Download the latest version of [SD Memory Card Formatter](https://www.sdcard.org/downloads/formatter/sd-memory-card-formatter-for-windows-download/).
+2. Insert your SD card into your computer.
+3. Run `SD Card Formatter Setup` (the `.exe` file) in the downloaded `.zip` file with Administrator privileges, then install the program.
+4. Run `SD Card Formatter` from the Start Menu.
+5. Select your SD card’s drive letter for `Select card`.
+   - Make sure you choose the correct drive letter, otherwise you might accidentally erase the wrong drive!
+6. Ensure that `Quick Format` is selected.
+7. Click `Format`.
+8. Click `OK`.
+9. Wait for the format to finish.
+10. Click `OK`.
+11. Close the SD Card Formatter program.
+
+:::warning Note
+
+**You're not done yet!** Your SD card will be formatted to exFAT at this point. The following steps will format it to FAT32.
+
+:::
+
+12. Download [GUIFormat.](https://ridgecrop.co.uk/guiformat.htm)
+13. Run `guiformat.exe`.
+14. Select your SD card’s drive letter for `Drive`.
+    - Make sure you choose the correct drive letter, otherwise you might accidentally erase the wrong drive!
+15. Set `Allocation unit size` to `32768`.
+16. Ensure that `Quick Format` is selected.
+17. Click `Start`.
+18. Click `OK`.
+
+:::info Errors in GUIFormat
+
+You may encounter an error while using GUIFormat. See below for possible codes and solutions:
+
+**Failed to open device: GetLastError()=32**
+
+- Close everything that may be using the SD card, such as any File Explorer windows.
+
+**GetLastError()=1117**
+
+- Your SD card write-protection switch may be enabled. The lock switch must be flipped upwards to allow writing to the SD card. (including formatting)
+
+:::
+
+19. Wait for the format to finish.
+20. Click `Close`.
+
+::::
+
+:::::
+
+::::::
+
+:::::::
 
 ### Section II - Checking SD card read/write for errors
 
@@ -58,9 +152,9 @@ Your antivirus software may detect this application as a virus. It is a false po
 
 :::
 
+::::::::
 
-
-
+:::::::: tab Linux
 
 ::: tip
 
@@ -81,7 +175,7 @@ Any 64GB or larger SD cards will be formatted to `exFAT` in this process. You _m
 3. 启动Linux终端
 4. 输入 `watch "lsblk"`
 5. 插入你的SD卡到你的Linux设备
-6. 观察终端输出内容 它输出内容应该是下面这样的：
+6. 观察终端输出内容它输出内容应该是下面这样的：
 
 ```
 ```
@@ -113,7 +207,7 @@ If your SD card is 32GB or less in capacity, skip to Section III.
 2. 启动Linux终端
 3. 输入 `watch "lsblk"`
 4. 插入你的SD卡到你的Linux设备
-5. 观察终端输出内容 它输出内容应该是下面这样的：
+5. 观察终端输出内容它输出内容应该是下面这样的：
 
 ```
 ```
@@ -126,16 +220,17 @@ If your SD card is 32GB or less in capacity, skip to Section III.
 
 ### 第 三 节 - 使用F3键
 
-1. Download and extract [the F3 archive](https://github.com/AltraMayor/f3/archive/v9.0.zip) anywhere on your computer.
+1. Download and extract [the F3 archive](https://github.com/AltraMayor/f3/archive/v10.0.zip) anywhere on your computer.
 2. 在F3文件夹里启动终端
 3. 输入 `make` 对F3进行打包
-4. 插入并安装SD卡，输入 `./f3write <your sd card mount point>`
-   - 等待处理完成， 处理完成时终端输出的内容看起来是这样的：
+4. Run `cd build` to move to the `build` directory where F3 has been compiled
+5. 插入并安装SD卡，输入 `./f3write <your sd card mount point>`
+   - 等待处理完成，处理完成时终端输出的内容看起来是这样的：
    ```
    ```
-5. 运行 `./f3read <你的SD卡挂载路径>`
+6. 运行 `./f3read <你的SD卡挂载路径>`
 
-- 等待处理完成， 处理完成时终端输出的内容看起来是这样的：
+- 等待处理完成，处理完成时终端输出的内容看起来是这样的：
   ```
   ```
 
@@ -153,9 +248,9 @@ If the test shows the result `Data LOST: 0.00 Byte (0 sectors)` your SD card is 
 
 :::
 
-::::
+::::::::
 
-:::: tab macOS
+:::::::: tab macOS
 
 ### 第一节 —— 用SD Formatter 格式化你的SD卡
 
@@ -220,7 +315,7 @@ If your SD card is 32GB or less in capacity, skip to Section III.
 2. 输入 `brew install f3`，从brew安装 F3
    - 如果你没有brew，请根据说明 [brew.sh](https://brew.sh) 安装
 3. 插入并安装SD卡，输入 `f3write <your sd card mount point>`
-   - 等待处理完成， 处理完成时终端输出的内容看起来是这样的：
+   - 等待处理完成，处理完成时终端输出的内容看起来是这样的：
    ```
    $ f3write /Volumes/SD\ CARD
    Free space: 29.71 GB
@@ -231,7 +326,7 @@ If your SD card is 32GB or less in capacity, skip to Section III.
    Average Writing speed: 4.90 MB/s
    ```
 4. 运行 `f3read <你的SD卡挂载点>`
-   - 等待处理完成， 处理完成时终端输出的内容看起来是这样的：
+   - 等待处理完成，处理完成时终端输出的内容看起来是这样的：
    ```
    ```
 
@@ -249,9 +344,9 @@ ___
 
 :::
 
+::::::::
 
-
-:::::
+:::::::::
 
 ::: tip
 

@@ -3,13 +3,19 @@
 1. 最新の [`TWiLightMenu-DSi.7z`](https://github.com/DS-Homebrew/TWiLightMenu/releases/latest/download/TWiLightMenu-DSi.7z) をダウンロード
    - ダウンロードがスタートしない場合は、[リリース ページ](https://github.com/DS-Homebrew/TWiLightMenu/releases/latest)を参照し、`Assets`までスクロールしてファイルをダウンロードしてください
 2. `TWiLightMenu-DSi.7z`を解凍
-   - If you're using Windows, right-click on `TWiLightMenu-DSi.7z`, click `Show more options` (if using Win11), hover over `7-zip`, then click `Open archive`
-3. If Unlaunch is not installed, delete `boot.nds` from the root of your SD card
-4. From `TWiLightMenu-DSi`, copy the following files/folders to your SD card root:
+   - Windowsをお使いの場合は、`TWiLightMenu-DSi.7z` を右クリックし、「その他のオプションを確認」（Windows 11の場合）を選択して、「7-zip」にカーソルを合わせ、「すべて展開」をクリックしてください
+3. Unlaunchがインストールされていない場合は、SDカードのルートから`boot.nds`を削除してください
+4. TWiLightMenu-DSiのファイル内から、次のファイル/フォルダをSDカードのルートにコピーしてください:
    - `_nds`
    - `BOOT.NDS`
    - `roms`
-   - If hiyaCFW is installed, copy the `title` folder to your SD card root as well
+   - hiyaCFWがインストールされている場合は、`title`フォルダをSDカードのルートにコピーしてください
+
+::: warning
+
+If you get an error thats says **"The filename you've specified is either invalid or too long. Specify a different filename"**, this means you are using the built in Windows Extractor and you must use a compatible extractor such as [7-zip](https://7-zip.org/) as specified in the [getting started](get-started.html) section.
+
+:::
 
 ::: tip
 

@@ -8,32 +8,126 @@
 
 :::
 
-::::: tabs
+::::::::: tabs
 
-:::: tab default Windows
+:::::::: tab default Windows
 
-### Section I - Formatting your SD card with sdFormatWindows
+### Section I - Formatting your SD card
 
 ::: warning
 
-It is **not** recommended to use the built in default Windows Formatting utility since this can cause compatibility problems with homebrew, as it does not format SD cards to the correct specifications set by the SD Association.
+Windows標準のフォーマット機能を使用することは推奨されません。この機能では、SDアソシエーションが定める適切な仕様に従ってSDカードをフォーマットできないため、自作ソフトとの間で互換性の問題が生じる可能性があるからです。
 
 :::
+
+Choose one formatting method, then continue to Section II to check your card for errors.
+
+::::::: tabs id="windows-formatter"
+
+:::::: tab default sdFormatWindows
+
+#### セクション I - sdFormatWindowsを使用したSDカードのフォーマット
 
 ::: tip
 
-Your antivirus software may detect this application as a virus. It is a false positive, as the application is safe to use.
+ウイルス対策ソフトウェアは、このアプリケーションをウイルスとして検出する可能性があります。しかしそれは誤検知です。アプリケーションは安全にご利用いただけます。
 
 :::
 
-1. Download the latest version of [sdFormatWindows](https://github.com/flashcarts/sdFormatWindows/releases/latest/download/sdFormatWindows.exe)
-2. Run the `sdFormatWindows` application (the `.exe` file) from the location you downloaded it to, adminstrator privileges are required
-3. Select your SD card drive
-   - If your SD card is **32GB or less**, you can use the default settings
-   - If your SD card is **64GB or more**, enable the **"Format as FAT32"** and **"Force 32KiB Cluster Size"** options
+1. [sdFormatWindows](https://github.com/flashcarts/sdFormatWindows/releases/latest/download/sdFormatWindows.exe)の最新版をダウンロードしてください
+2. ダウンロードした場所から `sdFormatWindows` アプリケーション（.exeファイル）を実行してください。実行には管理者権限が必要です
+3. SDカードドライブを選択してください
+   - SDカードが**32GB以下**の場合は、デフォルト設定を使用できます
+   - SDカードが**64GB以上**の場合は、"**Format as FAT32**"と "**Force 32KiB Cluster Size**"オプションを有効にしてください
 4. `フォーマット`を押してフォーマット作業を開始します
 
-### Section II - Checking SD card read/write for errors
+::::::
+
+:::::: tab SD Memory Card Formatter + GUIFormat
+
+#### Section I (Alternative) - SD Memory Card Formatter and GUIFormat
+
+::: warning
+
+Make sure to use the correct tab for your SD card size. This is important, or you may end up formatting to the wrong filesystem by choosing the wrong tab!
+
+:::
+
+::::: tabs id="windows-card-size"
+
+:::: tab default 32GB or less
+
+1. Download the latest version of [SD Memory Card Formatter](https://www.sdcard.org/downloads/formatter/sd-memory-card-formatter-for-windows-download/).
+2. Insert your SD card into your computer.
+3. Run `SD Card Formatter Setup` (the `.exe` file) in the downloaded `.zip` file with Administrator privileges, then install the program.
+4. Run `SD Card Formatter` from the Start Menu.
+5. Select your SD card’s drive letter for `Select Card`.
+   - Make sure you choose the correct drive letter, otherwise you might accidentally erase the wrong drive!
+6. Ensure that `Quick Format` is selected.
+7. Click `Format`.
+8. Click `OK`.
+9. Wait for the format to finish.
+10. Click `OK`.
+11. Close the SD Card Formatter program.
+
+::::
+
+:::: tab 64GB or larger
+
+1. Download the latest version of [SD Memory Card Formatter](https://www.sdcard.org/downloads/formatter/sd-memory-card-formatter-for-windows-download/).
+2. Insert your SD card into your computer.
+3. Run `SD Card Formatter Setup` (the `.exe` file) in the downloaded `.zip` file with Administrator privileges, then install the program.
+4. Run `SD Card Formatter` from the Start Menu.
+5. Select your SD card’s drive letter for `Select card`.
+   - Make sure you choose the correct drive letter, otherwise you might accidentally erase the wrong drive!
+6. Ensure that `Quick Format` is selected.
+7. Click `Format`.
+8. Click `OK`.
+9. Wait for the format to finish.
+10. Click `OK`.
+11. Close the SD Card Formatter program.
+
+:::warning Note
+
+**You're not done yet!** Your SD card will be formatted to exFAT at this point. The following steps will format it to FAT32.
+
+:::
+
+12. Download [GUIFormat.](https://ridgecrop.co.uk/guiformat.htm)
+13. Run `guiformat.exe`.
+14. Select your SD card’s drive letter for `Drive`.
+    - Make sure you choose the correct drive letter, otherwise you might accidentally erase the wrong drive!
+15. Set `Allocation unit size` to `32768`.
+16. Ensure that `Quick Format` is selected.
+17. Click `Start`.
+18. Click `OK`.
+
+:::info Errors in GUIFormat
+
+You may encounter an error while using GUIFormat. See below for possible codes and solutions:
+
+**Failed to open device: GetLastError()=32**
+
+- Close everything that may be using the SD card, such as any File Explorer windows.
+
+**GetLastError()=1117**
+
+- Your SD card write-protection switch may be enabled. The lock switch must be flipped upwards to allow writing to the SD card. (including formatting)
+
+:::
+
+19. Wait for the format to finish.
+20. Click `Close`.
+
+::::
+
+:::::
+
+::::::
+
+:::::::
+
+### セクション II - SDカードの読み書きエラーの確認
 
 1. [H2testwのアーカイブ](http://www.heise.de/ct/Redaktion/bo/downloads/h2testw_1.4.zip)をダウンロード・展開します
    - 上のリンクが切れているときは、[archive.orgから](https://web.archive.org/web/20210912045431/http://www.heise.de/ct/Redaktion/bo/downloads/h2testw_1.4.zip)ダウンロードしてください
@@ -42,7 +136,7 @@ Your antivirus software may detect this application as a virus. It is a false po
 3. H2testwで表示する言語を選択します
 4. `Select target`でお使いのSDカードを選択します
 5. 忘れずに`all available space`を選択します
-6. Click `Write + Verify` (If this option is greyed out, ensure you formatted the SD card with the steps in Section I)
+6. 「Write + Verify」をクリックしてください(このオプションがグレーアウトしている場合は、セクションIの手順に従ってSDカードがフォーマットされていることを確認してください)
 
 - 処理が完了するまで待ちます。 下記は出力の例です：
 
@@ -58,9 +152,9 @@ Your antivirus software may detect this application as a virus. It is a false po
 
 :::
 
-::::
+::::::::
 
-:::: tab Linux
+:::::::: tab Linux
 
 ::: tip
 
@@ -74,10 +168,10 @@ Your antivirus software may detect this application as a virus. It is a false po
 
 :::
 
-### Section I - Formatting your SD card with sdFormatLinux
+### セクション I - sdFormatLinuxを使用したSDカードのフォーマット
 
 1. SDカードがLinuxマシンに挿入されて**いない**ことを確認します
-2. Download and extract the latest version of [sdFormatLinux](https://github.com/profi200/sdFormatLinux/releases/download/v0.2.0/sdFormatLinux_v0.2.0.7z) to your computer
+2. [sdFormatLinux](https://github.com/profi200/sdFormatLinux/releases/download/v0.2.0/sdFormatLinux_v0.2.0.7z)の最新バージョンをダウンロードし、解凍してください
 3. Linuxのターミナルを起動します
 4. `watch "lsblk"`を打ちます
 5. SDカードをLinuxマシンに挿入します
@@ -89,20 +183,20 @@ mmcblk0     179:0    0   3,8G  0 disk
 └─mmcblk0p1 179:1    0   3,7G  0 part /run/media/user/FFFF-FFFF
 ```
 
-1. 追加されたデバイス名をメモしてください。 In our example above, it was `mmcblk0`
+1. 追加されたデバイス名をメモしてください。上記の例では、それは `mmcblk0` でした
    - `RO`が1になっていたら、ロックスイッチが下にスライドしないようにしてください
-   - Make sure that you're targetting the **device**, `mmcblk0`, not the partition, `mmcblk0p1`
+   - パーティション`mmcblk0p1`ではなく、デバイス`mmcblk0`を対象にしていることを確認してください
 2. Ctrl + C を押してメニューを終了します
-3. Navigate to where you have extracted sdFormatLinux
-4. Run `sudo ./sdFormatLinux -f -e trim /dev/(device name from above)` to format your SD card
+3. sdFormatLinuxを展開した場所へ移動してください
+4. `sudo ./sdFormatLinux -f -e trim /dev/(前述のデバイス名)`を実行してSDカードをフォーマットしてください
 
 ::: tip
 
-If you get an error message stating: `Error: Device is mounted`, you will need to run `sudo umount /dev/(partition name from above)` in order to complete the above step.
+「Error: Device is mounted」というエラーメッセージが表示された場合は、上記のステップを完了させるために、`sudo umount /dev/(前述のパーティション名)` を実行する必要があります。
 
 :::
 
-### Section II - Formatting your SD card with mkdosfs
+### セクション II - mkdosfsでフォーマット
 
 このセクションでは、64GB 以上の SD カードを FAT32 にフォーマットします。
 
@@ -124,18 +218,19 @@ mmcblk0     179:0    0   3,8G  0 disk
 └─mmcblk0p1 179:1    0   3,7G  0 part /run/media/user/FFFF-FFFF
 ```
 
-1. Take note of the device partition name. 上記の例では`mmcblk0p1`です
+1. デバイスのパーティション名をメモしてください。上記の例では`mmcblk0p1`です
    - `RO`が1になっていたら、ロックスイッチが下にスライドしないようにしてください
-   - Make sure you're targetting the **partition**, `mmcblk0p1`, not the device, `mmcblk0`
+   - `mmcblk0` ではなく `mmcblk0p1` という**デバイス**をターゲットにしていることを確認してください
 2. Ctrl + C を押してメニューを終了します
-3. Run `sudo mkdosfs /dev/(partition name from above) -s 64 -F 32` to format your SD card to FAT32
+3. SDカードをFAT32形式でフォーマットために、`sudo mkdosfs /dev/(前述のパーティション名) -s 64 -F 32` を実行してください
 
 ### セクション III - F3の使用
 
-1. Download and extract [the F3 archive](https://github.com/AltraMayor/f3/archive/v9.0.zip) anywhere on your computer.
+1. [F3のアーカイブ](https://github.com/AltraMayor/f3/archive/v10.0.zip)をダウンロード・展開してください。
 2. F3のディレクトリでターミナルを起動します
 3. `make`を実行してF3をコンパイルします
-4. SDカードを挿入してマウントしたら、`./f3write <your sd card mount point>`を実行します
+4. `cd build` を実行して、F3 がコンパイルされた `build` ディレクトリに移動します
+5. SDカードを挿入してマウントしたら、`./f3write <your sd card mount point>`を実行します
    - 処理が完了するまで待ちます。 下記は出力の例です：下記は出力の例です：
    ```
    $ ./f3write /media/michel/6135-3363/
@@ -146,7 +241,7 @@ mmcblk0     179:0    0   3,8G  0 disk
    Free space: 0.00 Byte
    Average Writing speed: 4.90 MB/s
    ```
-5. `./f3read <your sd card mount point>`を実行します
+6. `./f3read <your sd card mount point>`を実行します
 
 - 処理が完了するまで待ちます。 下記は出力の例です：下記は出力の例です：
   ```
@@ -178,9 +273,9 @@ ___
 
 :::
 
-::::
+::::::::
 
-:::: tab macOS
+:::::::: tab macOS
 
 ### セクション I - SDメモリカードフォーマッターでフォーマット
 
@@ -198,7 +293,7 @@ ___
 
 1. [SDメモリカードフォーマッター](https://www.sdcard.org/ja/downloads-2/formatter-2/)の最新版をダウンロードします
    - エンドユーザーライセンス契約に同意してダウンロードを始めてください
-2. ダウンロードした`.zip`ファイルに含まれる`Install SD Card Formatter`（`.mpkg`ファイル）を実行します
+2. ダウンロードした`.zip`ファイルに含まれる`Install SD Card Formatter`(`.mpkg`ファイル)を実行します
 3. `SDカードフォーマッタ`を実行します
 4. SDカードを選択します
 5. `クイックフォーマット`が選択されていることを確認します
@@ -222,7 +317,7 @@ SDカードの容量が32GB以下の場合は、ここを飛ばしてセクシ�
    - SDカードが正しく選択されていることを確認してください。さもないと、意図しないドライブを消してしまう可能性があります！
 4. 上部にある`消去`をクリックします
 5. `フォーマット`を`MS-DOS (FAT32)`に設定します
-   - El Capitan（10.11）〜Catalina（10.15）では`MS-DOS (FAT)`を選択してください。
+   - El Capitan(10.11)〜Catalina(10.15)では`MS-DOS (FAT)`を選択してください。
 6. `方式`を`マスター・ブート・レコード`に設定します
    - `方式`が表示されない場合、`キャンセル`をクリックし、ボリュームではなくデバイスを選択してください
 7. `消去`をクリックし、`完了`をクリックします
@@ -236,7 +331,7 @@ SDカードの容量が32GB以下の場合は、ここを飛ばしてセクシ�
    - `パーティション作成`が表示されない場合、ボリュームではなくデバイスを選択してください
 4. `パーティションのレイアウト：`を`1 パーティション`に設定します
 5. `フォーマット`を`MS-DOS (FAT)`に設定します
-6. オプションボタン（パーティション テーブルの下）から、`マスター・ブート・レコード`を選択します
+6. オプションボタン(パーティション テーブルの下)から、`マスター・ブート・レコード`を選択します
 7. `OK` -> `適用` -> `パーティション`とクリックしていきます
 
 ### セクション III - F3の使用
@@ -286,9 +381,9 @@ ___
 
 :::
 
-::::
+::::::::
 
-:::::
+:::::::::
 
 ::: tip
 

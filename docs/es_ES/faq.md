@@ -142,6 +142,7 @@ Hemos dejado de recomendar el uso de Lazy DSi Downloader para evitar que otros u
   - Algunas aplicaciones, como hiyaCFW, pueden ver tiempos de carga prolongados según la capacidad de la tarjeta utilizada
 - Se recomienda el uso de tarjetas de velocidad clase 8 o superior
 - Lee la [guía de tarjetas MicroSD falsificadas](https://www.flashcarts.net/microsd-fakes) para confirmar que no vas a comprar una tarjeta SD o MicroSD falsa.
+- Not all SD card brands are compatible with the DSi, particularly certain budget brands, as they do not appear to work properly with the DSi, so please ensure you get a brand [not listed in this page.](https://www.flashcarts.net/microsd-compatibility)
 
 ## ¿Puedo usar la tarjeta SD de mi consola en otros sistemas?
 

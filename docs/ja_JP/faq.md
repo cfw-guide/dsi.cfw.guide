@@ -8,7 +8,7 @@ DSiWare を購入したことがないなら、DSi を更新することは**お
 - 古いエクスプロイトはもう利用できません。推奨されるエクスプロイトを現状で利用できないようであれば更新が必須かもしれません。
 - マジコンの互換性が低下します。しかしながらUnlaunchをインストールすればこの問題は回避できます。
 
-The only exception is an Unlaunch installation on a DSi with System Version 1.4.2 – this version is currently unsupported by Safe Unlaunch Installer (due to a bug), and requires updating your DSi console to 1.4.5.
+唯一の例外は、システムバージョン1.4.2のDSiでのUnlaunchのインストールです。 – このバージョンは現在、(バグが存在するため)Safe Unlaunchインストーラーでサポートされていないので、DSiコンソールを1.4.5にアップデートする必要があります。
 
 ## 最も良いエクスプロイトはどれですか？
 
@@ -91,7 +91,7 @@ Unlaunchをインストールしても、Flipnote Lennyを使用しても、何�
 
 吸い出したDSソフトで遊ぶには、マジコンもしくはnds-bootstrap（Slot-1の読み書きをリダイレクトすることで、内部SDカードからゲームをプレイ可能にするプログラム）の使用が必要です。
 
-- With TWiLight Menu++ & AKMenu-Next you can navigate your SD card to find ROM files to play with nds-bootstrap. The advantages to using these menus are having a cheat menu, per-game settings, and avoiding the restrictions that forwarders bring. つまり、ROMファイルを適当に配置するだけで、事前準備なしでプレイできます。 39タイトルという制約（後述）もなく、hiyaCFWやUnlaunchも必要なく、利用できるSDカードの（空き）容量制限もありません
+- TWiLight Menu++とAKMenu-Nextを使えば、SDカード内のROMをnds-bootstrapでプレイすることができます。これらのメニューを使用する利点は、チートメニューが使えること、ゲームごとに設定を変更できること、フォワーダ（下記リンク参照）による制限を回避できることです。つまり、ROMファイルを適当に配置するだけで、事前準備なしでプレイできます。 39タイトルという制約（後述）もなく、hiyaCFWやUnlaunchも必要なく、利用できるSDカードの（空き）容量制限もありません
 - hiyaCFW ユーザーは、DS-Homebrew Wiki の [DS ゲームフォワーダー](https://wiki.ds-homebrew.com/ds-index/forwarders?tab=tab-dsi-sd-card) ガイドを使用して、SDNAND の DSi メニューのフォワーダーを作成できますが、いくつかの制限があります。 39タイトルまでの厳しい制限があり、作成自体がTWiLight Menu++を使うよりも不便です。
   - hiyaCFWを持っておらず、フォワーダーを使用したい場合は、DS-Homebrew Wikiの[hiyaCFWインストールガイド](https://wiki.ds-homebrew.com/hiyacfw/installing)を実行してください
 
@@ -101,7 +101,7 @@ Unlaunchをインストールしても、Flipnote Lennyを使用しても、何�
   - 更新する前に**アンインストール**する必要はありません
 - **hiyaCFW** - [updated release]（https://github.com/RocketRobz/hiyaCFW/releases)から最新のリリースをダウンロードし、SDカードのルートの\`hiya.dsi\`と置き換えてください
 - **TWilight Menu++** - [DS-Homebrew Wiki](https://wiki.ds-homebrew.com/twilightmenu/updating-dsi) の指示に従ってください
-- **AKMenu-Next** - Follow the instructions on the [AKMenu-Next Documentation](https://coderkei.github.io/akmenu-next-docs/guides/akmenu-next/#__tabbed_1_5)
+- **AKMenu-Next** - [AKMenu-Next ドキュメント](https://coderkei.github.io/akmenu-next-docs/guides/akmenu-next/#__tabbed_1_5)に記載されている手順に従ってください。
 - **nds-bootstrap** - `nds-bootstrap-hb-release.nds` と `nds-bootstrap-release.nds` を SD カードのルートにある `_nds` フォルダにコピーしてください
   - TWiLight Menu++を使用している場合は、すでに最新のnds-bootstrapが含まれている可能性が高いです
 - **GodMode9i, dumpTool, Forwarder3-DS, その他** - ダウンロード時の手順に従ってください
@@ -115,7 +115,7 @@ Unlaunchをインストールしても、Flipnote Lennyを使用しても、何�
 
 ## ペアレンタルコントロールを解除するにはどうしたらいいですか？
 
-- The [mkey generator](https://mkey.nintendohomebrew.com) can generate the code required to remove parental controls
+- [mkey generator](https://mkey.nintendohomebrew.com)で、ペアレンタルコントロールを解除するために必要なコードを生成できます
 
 ## DSiのリージョン（地域）を変更できますか？
 
@@ -141,7 +141,8 @@ Lazy DSi Downloader は、必要なファイルとフォルダーをダウンロ
 - 1GB以上2TB以下のどんな容量でも使用できます。一般的な使い方では、8GBで十分です
   - hiyaCFWなどの一部のソフトウェアでは、SDカードの容量が大きいほどロード時間が長くなることがあります
 - スピードクラス8以上をお勧めします
-- Read the [Counterfeit MicroSD Cards Guide](https://www.flashcarts.net/microsd-fakes) to ensure you do not end up with a counterfeit SD/MicroSD card
+- 偽造SD/microSDカードを入手しないよう、[偽造microSDカードに関するガイド](https://www.flashcarts.net/microsd-fakes)をお読みください
+- Not all SD card brands are compatible with the DSi, particularly certain budget brands, as they do not appear to work properly with the DSi, so please ensure you get a brand [not listed in this page.](https://www.flashcarts.net/microsd-compatibility)
 
 ## 他の本体で同じDSiのSDカードを使用できますか？
 

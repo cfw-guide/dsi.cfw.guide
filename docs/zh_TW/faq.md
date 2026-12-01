@@ -142,6 +142,7 @@ Lazy DSi Downloader 是一個程式，基本上允許您透過下載並將必要
   - 某些軟體（例如 hiyaCFW）在SD卡容量較大的情況下可能會出現更長的載入時間
 - 建議使用 Speed Class 8 或更高
 - Read the [Counterfeit MicroSD Cards Guide](https://www.flashcarts.net/microsd-fakes) to ensure you do not end up with a counterfeit SD/MicroSD card
+- Not all SD card brands are compatible with the DSi, particularly certain budget brands, as they do not appear to work properly with the DSi, so please ensure you get a brand [not listed in this page.](https://www.flashcarts.net/microsd-compatibility)
 
 ## 我可以在其他主機上使用我 Nintendo DSi 的SD卡嗎？
 

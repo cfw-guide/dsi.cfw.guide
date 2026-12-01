@@ -50,15 +50,15 @@
 
 - Το πιο γρήγορο και πιο «ελαφρύ» μενού που είναι διαθέσιμο.
 - Δεν λείπουν λειτουργίες από το μενού (π.χ. μενού εκκίνησης και μενού πληροφοριών/ρυθμίσεων γραφικών) σε σύγκριση με το Wood UI από το TWLMenu++.
-- Customizable by installing user-made custom themes compatible with Wood R4 & AKAIO as well as it's own upgraded themes.
+- Δυνατότητα προσαρμογής με θέματα που έχουν δημιουργηθεί από τους χρήστες και είναι συμβατά με τα Wood R4 και AKAIO, ενώ παρέχονται και δικά του, αναβαθμισμένα θέματα.
 - Δυνατότητα εκκίνησης παιχνιδιών από παλαιότερες κονσόλες, συμπεριλαμβανομένου του GBA, με την [εγκατάσταση ενός προσθέτου.](https://coderkei.github.io/akmenu-next-docs/guides/plugins/)
 - Δυνατότητα παράλληλης εγκατάστασης με το hiyaCFW.
 
 ### Μειονεκτήματα
 
-- Only offers the Wood/Acekard-style interface; TWiLight Menu++ offers several interface styles.
-- GBA support requires a separately installed plugin.
-- Box art is only shown with themes that support covers.
+- Προσφέρει μόνο το γραφικό περιβάλλον Wood/Acekard· το TWiLight Menu++ προσφέρει διάφορα στυλ για το γραφικό περιβάλλον.
+- Η υποστήριξη GBA απαιτεί την εγκατάσταση ενός ξεχωριστού προσθέτου.
+- Τα εξώφυλλα συσκευασίας των παιχνιδιών εμφανίζονται μόνο σε θέματα που υποστηρίζουν εξώφυλλα.
 
 ## [Unlaunch Standalone](installing-unlaunch-standalone.html)
 

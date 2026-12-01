@@ -7,21 +7,22 @@
 - ダウンロードしたファイルをSDカードへコピーする手段
 - [7-Zip](https://www.7-zip.org/) (Windows), [The Unarchiver](https://apps.apple.com/us/app/the-unarchiver/id425424353) (macOS), または [ZArchiver](https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver) (Chromebook) などのZipファイルを解凍できるアプリケーション
   - WinRARの使用はお勧めしません。ファイルが壊れる恐れがあるためです。
-  - Windows 11を使用している場合は、ファイル名が長すぎるか無効であるというエラーが発生するため、Windows標準の解凍機能を使用しないことをお勧めします。
-- A good quality name-brand SD card (or name-brand MicroSD with SD adapter). **This is important as you may encounter compatibility issues and loss of data using an off-brand or counterfeit SD card!** For more information, [please see this article](https://www.flashcarts.net/microsd-fakes) on fake MicroSD cards, the information it has also applies to full size SD cards.
+  - Windows 11を使用している場合は、ファイル名が長すぎるか無効であるというエラーが発生するため、Windows標準の解凍機能を使用しないことをお勧めします
+- 品質の良い有名ブランドのSDカード(または、SDアダプター付きの有名ブランド製microSDカード)。**非正規ブランド品や偽造品のSDカードを使用すると、互換性の問題が生じたり、データが失われたりする可能性があるため、注意が必要です！** 偽造microSDカードに関する詳細については、[こちらの記事](https://www.flashcarts.net/microsd-fakes)をご覧ください。なお、ここに記載されている情報は、標準サイズのSDカードにも当てはまります。
+  - **Not all SD card brands are compatible with the DSi** and will cause strange issues and homebrew & games may not work properly on them so please ensure you get a brand that is not listed as incompatible. The list of incompatible SD cards is [listed on this page.](https://www.flashcarts.net/microsd-compatibility)
 
 ## セクション I - 準備
 
 ::: warning
 
-Ensure your SD card is [formatted correctly with this guide](sd-card-setup.html). You may encounter compatibility problems with homebrew or an SD Card with the wrong filesystem by skipping this step.
+SDカードが[このガイド](sd-card-setup.html)に従って正しくフォーマットされているか確認してください。この手順をスキップすると、自作ソフトとの互換性の問題が生じたり、ファイルシステムが適切でないSDカードを使用することになったりする可能性があります。
 
 :::
 
 1. SDカードをPCに挿入します
 2. 最新の [dumpTool](https://dsi.cfw.guide/assets/files/dumptool/boot.nds) を`boot.nds`としてダウンロードしてください
 3. `boot.nds`ファイルをSDカードのルートにコピーします
-   - Make sure it is specifically named `boot.nds` instead of `boot (1).nds` or any other name
+   - `boot (1).nds` または他の名前の代わりに `boot.nds` という名前であることを確認してください
 
 ::: tip
 
@@ -44,7 +45,7 @@ Unlaunch は DSi コンソール自体にインストールされるブートコ
 
 Memory PitはDSiカメラを利用したエクスプロイトで、すべてのファームウェアバージョンに対応しています。
 
-Unlaunchをインストールせずにエクスプロイトを使用すると、一部のHomebrewとの互換性が制限される可能性があります。 If you encounter issues with DSi homebrews and/or the camera function in DSi-Enhanced games, you can return to this guide and set up an [alternate exploit](alternate-exploits.html) instead.
+Unlaunchをインストールせずにエクスプロイトを使用すると、一部のHomebrewとの互換性が制限される可能性があります。 DSiのHomebrewやDSi強化対応ゲームのカメラ機能に問題が生じた場合は、このガイドに戻って、代わりに[他のエクスプロイト](alternate-exploits.html) を試すことができます。
 
 ::: tip
 

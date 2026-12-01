@@ -1,4 +1,4 @@
-# Installing Unlaunch Standalone
+# スタンドアローンのUnlaunchのインストール
 
 あなたはUnlaunchをインストールしようとしています。UnlaunchはDSiコンソールにインストールされる永久ブートコードエクスプロイトです。 起動時にコンソールを完全に制御できます。その結果、DSiシステムアプリやDSiWareタイトルから制限なく、Homebrewアプリケーションがハードウェアにフルアクセスできるようになります。
 
@@ -29,7 +29,7 @@ UnlaunchにはニンテンドーDSi開発機との互換性はありません。
 ## セクション I - SD カードのセットアップ
 
 1. [Safe Unlaunch installer](https://github.com/edo9300/unlaunch-installer/releases/latest/download/unlaunch-installer.dsi) の最新版をダウンロード
-2. Delete `boot.nds` from the root of your SD card
+2. SDカードのルートにある既存の`boot.nds`を削除してください
 3. SDカードのルートに`unlaunch-installer.dsi`を配置してください
 4. `unlaunch-installer.dsi` の名前を `boot.nds` に変更してください
 
@@ -43,14 +43,14 @@ Unlaunchが既にインストールされている場合は、セクション IV
 
 1. DSi メニューで、本体設定を起動します(アイコンはグレーで、白いレンチがあります)
    - バージョンは上画面の右下に表示されます
-   - If the version is `Ver 1.4.2`, proceed with performing a system update
-   - If the version is _not_ `Ver 1.4.2`, go straight to [Section III](#section-iii-installing-unlaunch)
+   - バージョンが `Ver1.4.2`の場合は、システムアップデートの実行を続行してください
+   - バージョンが `Ver1.4.2`でない場合は、[セクション III](#section-iii-installing-unlaunch)に進んでください
 2. `4`をタッチして4ページ目に進んでください
 3. `本体の更新`をタッチしてください
    - コンソールの言語があなたの母国語でない場合は、3番目のオプションを選択してください
 4. インターネットに接続して更新するように求められたら「はい」をタッチしてください
    - コンソールの言語があなたの母国語でない場合は、左側のオプションを選択してください
-   - If the version is already up to date, go straight to [Section III](#section-iii-installing-unlaunch)
+   - バージョンがすでに最新の場合は、[セクション III](#section-iii-installing-unlaunch)に進んでください
 5. `次へ`をタッチしてください
    - コンソールの言語があなたの母国語でない場合は、右側のオプションを選択してください
 6. `同意する`をタッチしてください
@@ -66,8 +66,8 @@ Unlaunchが既にインストールされている場合は、セクション IV
    - バッテリーLEDが赤色の場合、コンソールを充電するように教えてくれます。充電コードを接続後に`Yes`を選択してください
 3. デフォルトの背景を変更したい場合は、 `[Custom background]` を選択し、 <kbd class="face">A</kbd> を押して使用する背景を選択してください
    - 3 つのカスタム背景が含まれていますが、SD カードのルートにある `backgrounds` というフォルダーにさらに追加できます (フォルダーが存在しない場合は作成してください)
-4. If you want to disable the DSi menu music, select `Disable DSi menu sound` and press <kbd class="face">A</kbd> to turn it off
-5. If you want to disable the DSi splash (with health and safety message), select `Disable DSi menu H&S` and press <kbd class="face">A</kbd> to turn it off
+4. DSiメニュー音楽を無効にしたい場合は、`Disable DSi menu sound` を選択し、 <kbd class="face">A</kbd> を押してオフにしてください
+5. DSiスプラッシュ(健康と安全のために)を無効にしたい場合は、`Disable DSi menu H&S` を選択し、 <kbd class="face">A</kbd> を押してオフにしてください
 6. Unlaunchがすでにインストールされている場合は、`Uninstall unlaunch` または `Restore launcher tmd` を選択し、完了したら <kbd class="face">A</kbd> を押してください
 7. `Install unlaunch`を選択し、<kbd class="face">A</kbd>を押してください
 8. インストールが完了したら、 <kbd class="face">A</kbd> ボタンを押してください
@@ -79,13 +79,13 @@ Unlaunchが既にインストールされている場合は、セクション IV
 
 ## セクション IV - Unlaunchの設定
 
-Currently, Unlaunch defaults to launching its Filemenu on boot, but this can be changed to boot to the original DSi menu.
+現在、Unlaunchは起動時にデフォルトで「Filemenu」を起動する設定になっていますが、これを変更して、起動時に本来のDSiメニューが表示されるようにすることもできます。
 
 1. <kbd class="face">A</kbd>と<kbd class="face">B</kbd>を押したままDSiの電源を入れます
    - これはUnlaunchのファイルメニューを開くホットキーです
    - 何もリストされていない場合、または NAND の内容のみリストされている場合 (下にスクロールしても)、[SD カードを再フォーマット](sd-card-setup.html)する必要があります
-2. Navigate to `OPTIONS`, and select the `NO BUTTON` option
-3. In the list that follows, select `Launcher`
+2. `OPTIONS`に移動し、`NO BUTTON`という項目を選択してください
+3. その中のリストから`Launcher`を選択してください
 4. `SAVE & EXIT`を選択し、本体の電源を切ってください
 
 ## セクション V - SDカードのクリーンアップ
